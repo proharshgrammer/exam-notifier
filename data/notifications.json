@@ -1,5 +1,27 @@
 [
   {
+    "title": "REPORTING SCHEDULE AND INSTRUCTIONS FOR PROVISIONAL ADMISSION TO (2nd ROUND) PG [MD (HOM.)] & PG [MD/MS (AYURVEDIC)] FOR THE SESSION 2026-27",
+    "url": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/11/202611281720632143.pdf",
+    "exam": "OJEE",
+    "exam_id": "ojee",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://ojee.nic.in/",
+    "id": "176aed3336493d6cc54aab0619ddc7b0",
+    "fetched_at": "2026-11-28T18:10:52.013963+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261128230042.PDF",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "e7b5de188b425f5f5e64c144844b5a6b",
+    "fetched_at": "2026-11-28T18:06:56.887827+00:00"
+  },
+  {
     "title": "CORREGENDUM OF COUNSELLING SCHEDULE – PGAC (CODE 196) & PGHC (CODE 700) (THROUGH AIAPGET 2026) ROUND 01 OFFLINE COUNSELLING.",
     "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/11/202611271007690748.pdf",
     "exam": "GGSIPU (IPU)",
@@ -5476,27 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "41578f26cc21f819a60e0740a7b33f1b",
     "fetched_at": "2026-08-14T10:37:51.595190+00:00"
-  },
-  {
-    "title": "Schedule of 1st Counselling Bachelor of Optometry, CET CODE-169 FOR THE ADMISSION SESSION:2026-27_dated-14.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260814950019947.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "cd3db0ca6434a1da9796179c71f658b9",
-    "fetched_at": "2026-08-14T10:37:50.254490+00:00"
-  },
-  {
-    "title": "Schedule of 1st Counselling POST GRADUATE DIPLOME IN REHABILIATION PSYCHOLOGY, CET CODE-167 for the A.S: 2026-27_dated-14.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608141106870958.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "d71ce846dbf25ed0920d55f7378c3f32",
-    "fetched_at": "2026-08-14T10:37:47.990553+00:00"
   }
 ]
