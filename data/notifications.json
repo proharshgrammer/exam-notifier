@@ -1,5 +1,60 @@
 [
   {
+    "title": "LIST OF CANDIDATE ADMITTED DURING 1ST COUNSELLING IN THE PROGRAMME PGAC (CODE 196)_dated-01.12.2026",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612011646892060.pdf",
+    "exam": "GGSIPU (IPU)",
+    "exam_id": "ggsipu",
+    "category": "Counselling",
+    "source_label": "IPU Portal",
+    "source_url": "https://ipu.admissions.nic.in/",
+    "id": "a34a7fcfc92c78d20142eeec52d1e68a",
+    "fetched_at": "2026-12-02T04:13:31.616806+00:00"
+  },
+  {
+    "title": "LIST OF CANDIDATE ADMITTED DURING 1ST COUNSELLING IN THE PROGRAMME PGHC (CODE 700)_dated-01.12.2026",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/20261201614777498.pdf",
+    "exam": "GGSIPU (IPU)",
+    "exam_id": "ggsipu",
+    "category": "Counselling",
+    "source_label": "IPU Portal",
+    "source_url": "https://ipu.admissions.nic.in/",
+    "id": "f410952bbed3a6e4b5af8444edfcb553",
+    "fetched_at": "2026-12-02T04:13:30.132321+00:00"
+  },
+  {
+    "title": "Date Sheet for Term End Examinations of Open and Distance Learning (ODL) Programmes – I, II, III & IV Semesters (M.A. JMC, M.A. Hindi and M.Com.), Jan–Feb 2027, Academic Session 2026–27.",
+    "url": "https://www.cuh.ac.in/admin/uploads/files/ddecdoedatesheet.pdf",
+    "exam": "CU Haryana",
+    "exam_id": "cu_haryana",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://www.cuh.ac.in/",
+    "id": "ceccf2eda8fbb2716322d47feefa65df",
+    "fetched_at": "2026-12-02T04:13:12.030890+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261201132332.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "080ec400d230d6783d241f0291088266",
+    "fetched_at": "2026-12-02T04:09:14.128073+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261201202246.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "7cc9c9d99b874af20db504e40152bd19",
+    "fetched_at": "2026-12-02T04:09:11.728099+00:00"
+  },
+  {
     "title": "Notice for the programmes Post Graduate Ayurveda Courses (Code 196) and Post Graduate Homeopathy Courses (Code 700): A.S. 2026-27_dated-30.11.2026",
     "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/11/20261130726379456.pdf",
     "exam": "GGSIPU (IPU)",
@@ -5443,60 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "2041c3784b4d351d2b1063acae4d41b3",
     "fetched_at": "2026-08-17T08:52:46.694849+00:00"
-  },
-  {
-    "title": "FINAL OPPORTUNITY FOR FILLING UP OF ONLINE APPLICATION/ REGISTRATION FORMS FOR EXTENDED OPEN HOUSE OFFLINE COUNSELLING OF B.ARCH, PROG. (CODE-100) A.S: 2026-27_dated-17.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/2026081799329093.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "a1de94fbb442172f953c60f84d2e4cc5",
-    "fetched_at": "2026-08-17T08:52:44.641522+00:00"
-  },
-  {
-    "title": "Corrigendum regarding Schedule of Spot Round 2 B.Tech, BCA, B.COM and BBA/BBA-MBA integrated_dated-17.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608171233683044.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "321afa0a3f7afd5b6bf056d1702bd642",
-    "fetched_at": "2026-08-17T07:37:12.324929+00:00"
-  },
-  {
-    "title": "Latest @ NTA",
-    "url": "https://nta.ac.in/Download/Notice/Notice_20260816203522.pdf",
-    "exam": "JEE Mains",
-    "exam_id": "jee_mains",
-    "category": "Engineering Entrance",
-    "source_label": "NTA Official Website",
-    "source_url": "https://nta.ac.in/",
-    "id": "d680a1f68380da4dbcd4020878d59d56",
-    "fetched_at": "2026-08-16T15:24:54.328638+00:00"
-  },
-  {
-    "title": "Latest @ NTA",
-    "url": "https://nta.ac.in/Download/Notice/Notice_20260816162703.pdf",
-    "exam": "JEE Mains",
-    "exam_id": "jee_mains",
-    "category": "Engineering Entrance",
-    "source_label": "NTA Official Website",
-    "source_url": "https://nta.ac.in/",
-    "id": "7afc52ec5f3938be3e54115b96a3179e",
-    "fetched_at": "2026-08-16T11:23:29.761094+00:00"
-  },
-  {
-    "title": "Latest @ NTA",
-    "url": "https://nta.ac.in/Download/Notice/Notice_20260816120713.pdf",
-    "exam": "JEE Mains",
-    "exam_id": "jee_mains",
-    "category": "Engineering Entrance",
-    "source_label": "NTA Official Website",
-    "source_url": "https://nta.ac.in/",
-    "id": "e9f9ea9969ea1fe52d86bc08fa4a9f15",
-    "fetched_at": "2026-08-16T06:45:11.488338+00:00"
   }
 ]
