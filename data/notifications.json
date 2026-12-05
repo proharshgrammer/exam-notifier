@@ -1,5 +1,38 @@
 [
   {
+    "title": "NOTICE FOR EXTENSION OF WITHDRAWAL/EXIT PERIOD FROM SEAT ALLOCATION PROCESS BEFORE 3rd ROUND ALLOTMENT UNDER PG [MD (HOM.)] & PG [MD/MS (AYURVEDIC)] PROGRAMMES",
+    "url": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/20261205880108895.pdf",
+    "exam": "OJEE",
+    "exam_id": "ojee",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://ojee.nic.in/",
+    "id": "f43f8dda310b4530f01268c635da3220",
+    "fetched_at": "2026-12-05T13:09:37.579027+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261205124428.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "cb491cd792b1db23c648b51200c238f0",
+    "fetched_at": "2026-12-05T13:05:16.119943+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "e402b5a169f8098acb96f329e58283ca",
+    "fetched_at": "2026-12-05T13:05:13.300039+00:00"
+  },
+  {
     "title": "NOTICE FOR WITHDRAWAL/EXIT FROM SEAT ALLOCATION PROCESS BEFORE 3 rd ROUND ALLOTMENT UNDER PG [MD (HOM.)] & PG [MD/MS (AYURVEDIC)] PROGRAMMES",
     "url": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/20261203557933043.pdf",
     "exam": "OJEE",
@@ -5465,38 +5498,5 @@
     "source_url": "https://www.comedk.org/",
     "id": "4a5dc139bb1a64002c84fce77264d5a5",
     "fetched_at": "2026-08-17T11:57:16.218321+00:00"
-  },
-  {
-    "title": "Click here for Engineering Cut Off Ranks after Round 2 Allotment",
-    "url": "https://www.comedk.org/uploads/Engineering_Cut_Off_Ranks_after_Round_2_Allotment__Notified_on_07_08_2026.pdf",
-    "exam": "COMEDK",
-    "exam_id": "comedk",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.comedk.org/",
-    "id": "8aad399773e51e43fa0cc027b9ceec70",
-    "fetched_at": "2026-08-17T11:57:13.695245+00:00"
-  },
-  {
-    "title": "NOTIFICATION FOR NEET UG 2026 QUALIFIED CANDIDATES FOR OPENING OF CORRECTION/EDIT WINDOW ALONGWITH FRESH REGISTRATION AND MANDATORY UPLOADING OF EDUCATIONAL TESTIMONIALS, RESERVED CATEGORY D",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260817875294536.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "f006140ba3cd64fe641a0b51867c5a4e",
-    "fetched_at": "2026-08-17T11:33:37.394887+00:00"
-  },
-  {
-    "title": "EXTENSION of SCHEDULE FOR SPOT ROUND 2 (ONLINE) COUNSELLING: FOLLOWED BY OFFLINE ROUND: FOR B.TECH/BBA/BCA and B.COM (H) PROG. through NLT/CET for the A.S:2026-27_dated-17.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260817560435642.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "a7278aa7a18f7ee2ac83f1106700583e",
-    "fetched_at": "2026-08-17T11:33:36.025981+00:00"
   }
 ]
