@@ -1,5 +1,16 @@
 [
   {
+    "title": "NOTICE FOR MD/MS AYURVEDA",
+    "url": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/20261207644187630.pdf",
+    "exam": "OJEE",
+    "exam_id": "ojee",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://ojee.nic.in/",
+    "id": "b9b134fc4760e87a3e9e5f2510faf3b0",
+    "fetched_at": "2026-12-07T11:26:10.253033+00:00"
+  },
+  {
     "title": "NOTICE FOR EXTENSION OF WITHDRAWAL/EXIT PERIOD FROM SEAT ALLOCATION PROCESS BEFORE 3rd ROUND ALLOTMENT UNDER PG [MD (HOM.)] & PG [MD/MS (AYURVEDIC)] PROGRAMMES",
     "url": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/20261205880108895.pdf",
     "exam": "OJEE",
@@ -5487,16 +5498,5 @@
     "source_url": "https://www.cuh.ac.in/",
     "id": "912db19bd9ed4b45181dba84402b93b4",
     "fetched_at": "2026-08-18T10:36:31.397682+00:00"
-  },
-  {
-    "title": "Engineering Cut Off Ranks after Round 2 Allotment. Notified on 07.08.2026",
-    "url": "https://comedk.org/uploads/Engineering-Cut-Off-Ranks-after-Round-2-Allotment-Notified-on-07.08.2026.pdf",
-    "exam": "COMEDK",
-    "exam_id": "comedk",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.comedk.org/",
-    "id": "4a5dc139bb1a64002c84fce77264d5a5",
-    "fetched_at": "2026-08-17T11:57:16.218321+00:00"
   }
 ]
