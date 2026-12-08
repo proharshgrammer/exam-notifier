@@ -1,5 +1,27 @@
 [
   {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "352fa1f2a9695f60ea2d14a5575ac0f0",
+    "fetched_at": "2026-12-08T11:44:05.421414+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "4b8ae5a34871ee17b4aa23365bb6d91b",
+    "fetched_at": "2026-12-08T11:44:02.056615+00:00"
+  },
+  {
     "title": "NOTICE FOR MD/MS AYURVEDA",
     "url": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/20261207644187630.pdf",
     "exam": "OJEE",
@@ -5476,27 +5498,5 @@
     "source_url": "https://www.comedk.org/",
     "id": "800416e2dba328015840f39af658ceaf",
     "fetched_at": "2026-08-18T11:32:06.259184+00:00"
-  },
-  {
-    "title": "Click here for Engineering- Cut-off Ranks after Round 3 Allotment",
-    "url": "https://www.comedk.org/uploads/Engineering-Cut-off-Ranks-after-Round-3-Allotment Notified-on-18.08.2026.pdf",
-    "exam": "COMEDK",
-    "exam_id": "comedk",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.comedk.org/",
-    "id": "b94137fd5c4bab7cb2b7fa3b99725739",
-    "fetched_at": "2026-08-18T11:32:03.935593+00:00"
-  },
-  {
-    "title": "Registration for University Yoga Team – Inter-University Competition 2026–27",
-    "url": "https://www.cuh.ac.in/admin/uploads/files/University Yoga Team Registration Notice.pdf",
-    "exam": "CU Haryana",
-    "exam_id": "cu_haryana",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.cuh.ac.in/",
-    "id": "912db19bd9ed4b45181dba84402b93b4",
-    "fetched_at": "2026-08-18T10:36:31.397682+00:00"
   }
 ]
