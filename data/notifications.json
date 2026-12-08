@@ -1,6 +1,17 @@
 [
   {
     "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "f8387e2cddf86056f8a70a7e14d4e2e1",
+    "fetched_at": "2026-12-08T23:19:28.875917+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf",
     "exam": "JEE Mains",
     "exam_id": "jee_mains",
@@ -5487,16 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "34bb44a32edb54e4cde68aebfe2a1acf",
     "fetched_at": "2026-08-18T11:32:35.801999+00:00"
-  },
-  {
-    "title": "Click here for Engineering - Vacant Seats after Round 3 Allotment",
-    "url": "https://www.comedk.org/uploads/Engineering-Vacant-Seats-after-Round-3-Allotment_Notified-on-18.08.2026.pdf",
-    "exam": "COMEDK",
-    "exam_id": "comedk",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.comedk.org/",
-    "id": "800416e2dba328015840f39af658ceaf",
-    "fetched_at": "2026-08-18T11:32:06.259184+00:00"
   }
 ]
