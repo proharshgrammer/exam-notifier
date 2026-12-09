@@ -1,5 +1,38 @@
 [
   {
+    "title": "MMMUT Ph.D. Admission (Even Semester 2026–27): List of Provisionally Selected Candidates & Registration Instructions",
+    "url": "https://www.mmmut.ac.in/News_content/31435news_12082026010035.pdf",
+    "exam": "MMMUT Counselling",
+    "exam_id": "mmmut",
+    "category": "Counselling",
+    "source_label": "MMMUT Main",
+    "source_url": "https://www.mmmut.ac.in/",
+    "id": "269e7751fadc04797332aeb9003bb467",
+    "fetched_at": "2026-12-09T07:56:00.892839+00:00"
+  },
+  {
+    "title": "Notice Regarding Advance Meal Booking for Students Residing in Girls' Hostels",
+    "url": "https://www.cuh.ac.in/admin/uploads/files/Notice-132Provost Office.pdf",
+    "exam": "CU Haryana",
+    "exam_id": "cu_haryana",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://www.cuh.ac.in/",
+    "id": "7b86fe01a84daf67b612abd32dacba32",
+    "fetched_at": "2026-12-09T07:55:15.584060+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "e41f6de98195c3feb16ab6f7388f33e2",
+    "fetched_at": "2026-12-09T07:50:17.368514+00:00"
+  },
+  {
     "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf",
     "exam": "JEE Mains",
@@ -5465,38 +5498,5 @@
     "source_url": "https://nta.ac.in/",
     "id": "dbd029c159ff44b07793ad653bc6c2be",
     "fetched_at": "2026-08-18T15:35:12.781500+00:00"
-  },
-  {
-    "title": "Notification – Rules Regarding the Conduct of Special/On-Demand Examinations for Candidates Appearing for Re-Examination",
-    "url": "https://www.cuh.ac.in/admin/uploads/files/Notification-Rules for Special-On Demand Examination.pdf",
-    "exam": "CU Haryana",
-    "exam_id": "cu_haryana",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.cuh.ac.in/",
-    "id": "6388c86131d61b78457c235fa30781ab",
-    "fetched_at": "2026-08-18T12:57:18.949541+00:00"
-  },
-  {
-    "title": "Click here for Architecture Vacant seats at the beginning of Round 2",
-    "url": "https://comedk.org/uploads/Architecture-Vacant-Seats-at-the-Beginning-of-Round-2.Notified on 18.08.2026.pdf",
-    "exam": "COMEDK",
-    "exam_id": "comedk",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.comedk.org/",
-    "id": "75e4509307b2ca60ec4e14d7d931efc7",
-    "fetched_at": "2026-08-18T11:58:21.379842+00:00"
-  },
-  {
-    "title": "SCHEDULE OF 2nd COUNSELLING MASTER IN CLINICAL PSYCHOLOGY (CET CODE-166) ADMISSION SESSION: 2026-27_dated-18.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260818650161918.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "34bb44a32edb54e4cde68aebfe2a1acf",
-    "fetched_at": "2026-08-18T11:32:35.801999+00:00"
   }
 ]
