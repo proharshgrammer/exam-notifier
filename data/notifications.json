@@ -1,5 +1,38 @@
 [
   {
+    "title": "Refund of Balance Fee deposited by the Candidates in affiliated Colleges towards Withdrawal of Admission during Academic Session 2026-27_dated 10.12.2026.",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/20261210111756679.pdf",
+    "exam": "GGSIPU (IPU)",
+    "exam_id": "ggsipu",
+    "category": "Counselling",
+    "source_label": "IPU Portal",
+    "source_url": "https://ipu.admissions.nic.in/",
+    "id": "ff80d400a9280f61a6a5618b5e9b7dbe",
+    "fetched_at": "2026-12-10T11:34:22.828447+00:00"
+  },
+  {
+    "title": "No Admission in Bachelor of Science in Emergency and Trauma Care Technology (B.Sc. EMTT) Programme (Code 164) for the Academic Session 2026-27_dated-10.12.2026.",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/20261210313971396.pdf",
+    "exam": "GGSIPU (IPU)",
+    "exam_id": "ggsipu",
+    "category": "Counselling",
+    "source_label": "IPU Portal",
+    "source_url": "https://ipu.admissions.nic.in/",
+    "id": "97cfad00d998cd76fecdbf1b0e56fb2e",
+    "fetched_at": "2026-12-10T11:34:21.173800+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "eddd3fb8faa4124e8bff62e6df727ce8",
+    "fetched_at": "2026-12-10T11:28:14.269981+00:00"
+  },
+  {
     "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261209155656.pdf",
     "exam": "JEE Mains",
@@ -5465,38 +5498,5 @@
     "source_url": "https://www.mmmut.ac.in/",
     "id": "7f4ffb1bfdfa87cdbd6682d1af63515c",
     "fetched_at": "2026-08-19T05:38:46.372645+00:00"
-  },
-  {
-    "title": "Contact Us",
-    "url": "https://www.mmmut.ac.in/pdf/Contact_list_TnP_2026-27.pdf",
-    "exam": "MMMUT Counselling",
-    "exam_id": "mmmut",
-    "category": "Counselling",
-    "source_label": "MMMUT Main",
-    "source_url": "https://www.mmmut.ac.in/",
-    "id": "c52950dfb90db4f2cbd92bae5b98d131",
-    "fetched_at": "2026-08-19T05:38:44.703462+00:00"
-  },
-  {
-    "title": "Placement Brochure",
-    "url": "https://www.mmmut.ac.in/Pdf/PlacementBrochure2026-27.pdf",
-    "exam": "MMMUT Counselling",
-    "exam_id": "mmmut",
-    "category": "Counselling",
-    "source_label": "MMMUT Main",
-    "source_url": "https://www.mmmut.ac.in/",
-    "id": "58fd22a8fddc9acc06a0be96dc3c52fa",
-    "fetched_at": "2026-08-19T05:38:43.313129+00:00"
-  },
-  {
-    "title": "Frequently Asked Questions (FAQs)Round 3 Allotment",
-    "url": "https://www.comedk.org/uploads/FREQUENTLY_ASKED_QUESTIONS_ROUND_3_ALLOTMENT.pdf",
-    "exam": "COMEDK",
-    "exam_id": "comedk",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.comedk.org/",
-    "id": "4d586a257b033b536b992570c9073993",
-    "fetched_at": "2026-08-19T05:37:43.276043+00:00"
   }
 ]
