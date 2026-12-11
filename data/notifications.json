@@ -1,5 +1,38 @@
 [
   {
+    "title": "Public Advisory regarding verification of the authenticity and recognition status of educational institutes before seeking admission or engaging in any dealing- reg._dated-11.12.2026",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612111550270703.pdf",
+    "exam": "GGSIPU (IPU)",
+    "exam_id": "ggsipu",
+    "category": "Counselling",
+    "source_label": "IPU Portal",
+    "source_url": "https://ipu.admissions.nic.in/",
+    "id": "2f360620f3ede14c2a0d221efcdb56fb",
+    "fetched_at": "2026-12-11T21:51:01.529086+00:00"
+  },
+  {
+    "title": "Notice Regarding Submission of Semester Fee for ODL Programmes (July 2026 Session) with Late Fee of Rs. 1,000 up to 31.12.2026",
+    "url": "https://www.cuh.ac.in/admin/uploads/files/178 Semester Fee Submission Last Date With Late Fee of 1000 signed.pdf",
+    "exam": "CU Haryana",
+    "exam_id": "cu_haryana",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://www.cuh.ac.in/",
+    "id": "f2c923dfda1b378c54937576066f66b3",
+    "fetched_at": "2026-12-11T21:50:44.568265+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "f386d6f8d5654e0179bee0aa9394376c",
+    "fetched_at": "2026-12-11T21:46:58.693685+00:00"
+  },
+  {
     "title": "Refund of Balance Fee deposited by the Candidates in affiliated Colleges towards Withdrawal of Admission during Academic Session 2026-27_dated 10.12.2026.",
     "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/20261210111756679.pdf",
     "exam": "GGSIPU (IPU)",
@@ -5465,38 +5498,5 @@
     "source_url": "https://www.comedk.org/",
     "id": "b2c0f97cbcc9d1aabfec49527a4be6b7",
     "fetched_at": "2026-08-19T06:54:16.892605+00:00"
-  },
-  {
-    "title": "NAAC SSR",
-    "url": "https://www.mmmut.ac.in/pdf/SSR_FINAL_19.08.2021.pdf",
-    "exam": "MMMUT Counselling",
-    "exam_id": "mmmut",
-    "category": "Counselling",
-    "source_label": "MMMUT Main",
-    "source_url": "https://www.mmmut.ac.in/",
-    "id": "0447b13825a23ca628c79908abe0c4c6",
-    "fetched_at": "2026-08-19T05:38:48.905713+00:00"
-  },
-  {
-    "title": "Malaviya Alumni Association (Revised)",
-    "url": "https://www.mmmut.ac.in/pdf/Bylaws-BOM-2025.pdf",
-    "exam": "MMMUT Counselling",
-    "exam_id": "mmmut",
-    "category": "Counselling",
-    "source_label": "MMMUT Main",
-    "source_url": "https://www.mmmut.ac.in/",
-    "id": "a1e9cdd7a8ac5da242f32e3a9b68f90d",
-    "fetched_at": "2026-08-19T05:38:47.607497+00:00"
-  },
-  {
-    "title": "NOC (No Objection Certificate)",
-    "url": "https://www.mmmut.ac.in/pdf/No_Objection_Certificate_MMMUT.pdf",
-    "exam": "MMMUT Counselling",
-    "exam_id": "mmmut",
-    "category": "Counselling",
-    "source_label": "MMMUT Main",
-    "source_url": "https://www.mmmut.ac.in/",
-    "id": "7f4ffb1bfdfa87cdbd6682d1af63515c",
-    "fetched_at": "2026-08-19T05:38:46.372645+00:00"
   }
 ]
