@@ -1,5 +1,16 @@
 [
   {
+    "title": "URGENT NOTICE REGARDING BAMS COUNSELLING",
+    "url": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/20261213226454776.pdf",
+    "exam": "OJEE",
+    "exam_id": "ojee",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://ojee.nic.in/",
+    "id": "ecd785caa35b6efef27b34ba3b238133",
+    "fetched_at": "2026-12-13T19:28:10.021917+00:00"
+  },
+  {
     "title": "Public Advisory regarding verification of the authenticity and recognition status of educational institutes before seeking admission or engaging in any dealing- reg._dated-11.12.2026",
     "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612111550270703.pdf",
     "exam": "GGSIPU (IPU)",
@@ -5487,16 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "71e650efa1dba148f7ba2feb30e2779b",
     "fetched_at": "2026-08-19T08:45:36.216352+00:00"
-  },
-  {
-    "title": "Click here for Architecture - Cut-Off Ranks after Round 1 Allotment",
-    "url": "https://comedk.org/uploads/Architecture-Cut_off_Ranks_after_Round-1_Allotment_Notified_on_12.08.2026.pdf",
-    "exam": "COMEDK",
-    "exam_id": "comedk",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.comedk.org/",
-    "id": "b2c0f97cbcc9d1aabfec49527a4be6b7",
-    "fetched_at": "2026-08-19T06:54:16.892605+00:00"
   }
 ]
