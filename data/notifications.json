@@ -1,5 +1,38 @@
 [
   {
+    "title": "SCHEDULE OF 2ND ROUND OF OFFLINE COUNSELLING FOR ADMISSION IN POSTGRADUATE AYURVEDA COURSES (CODE-196) (THROUGH AIAPPGET 2026)_dated-15.12.2026.",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612151060886552.pdf",
+    "exam": "GGSIPU (IPU)",
+    "exam_id": "ggsipu",
+    "category": "Counselling",
+    "source_label": "IPU Portal",
+    "source_url": "https://ipu.admissions.nic.in/",
+    "id": "2719d7c02c6fdc0824eb7c42ab22b597",
+    "fetched_at": "2026-12-16T02:37:20.304095+00:00"
+  },
+  {
+    "title": "SCHEDULE OFFLINE COUNSELLING FOR MASTER OF PROSTHETICS AND ORTHOTICS (MPO) (CODE-109) FOR THE A.S.2026-27_dated-15.12.2026.",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612151003739253.pdf",
+    "exam": "GGSIPU (IPU)",
+    "exam_id": "ggsipu",
+    "category": "Counselling",
+    "source_label": "IPU Portal",
+    "source_url": "https://ipu.admissions.nic.in/",
+    "id": "f2e6f9c1fc53292c97cb7612d83170a2",
+    "fetched_at": "2026-12-16T02:37:18.870405+00:00"
+  },
+  {
+    "title": "URGENT REVISED NOTICE REGARDING BAMS COUNSELLING",
+    "url": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/202612151989277056.pdf",
+    "exam": "OJEE",
+    "exam_id": "ojee",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://ojee.nic.in/",
+    "id": "3d83af7bd456df868e671976c3e5a6ad",
+    "fetched_at": "2026-12-16T02:36:53.897470+00:00"
+  },
+  {
     "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf",
     "exam": "JEE Mains",
@@ -5465,38 +5498,5 @@
     "source_url": "https://jacdelhi.admissions.nic.in/",
     "id": "17d0d79ad43b51fde5e863c72d503d01",
     "fetched_at": "2026-08-19T11:32:25.794208+00:00"
-  },
-  {
-    "title": "DTU – Special Spot Round Notice",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3e45823afe1e5120cec11fc4c379a0c67/uploads/2026/08/20260819334364589.pdf",
-    "exam": "JAC Delhi",
-    "exam_id": "jac_delhi",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://jacdelhi.admissions.nic.in/",
-    "id": "f07e7bc7c3c29b41aef192eee56c3cda",
-    "fetched_at": "2026-08-19T11:32:24.438626+00:00"
-  },
-  {
-    "title": "Prospectus for July 2026 Admission Session Centre for Distance and Online Education (CDOE)",
-    "url": "https://www.cuh.ac.in/admin/uploads/files/Prospectus_July_2026_merged.pdf",
-    "exam": "CU Haryana",
-    "exam_id": "cu_haryana",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.cuh.ac.in/",
-    "id": "660104c18ef86793d0b7c03bc3e49c38",
-    "fetched_at": "2026-08-19T11:32:13.925696+00:00"
-  },
-  {
-    "title": "ROUND 02 Commencement of process -Online Counselling Paramedical (B.PT/B.OT/BASLP/BPO/BMLS)(Code-119/124) and B.Ed.(SE) (Code-159) Choice Filling for the Academic Session 2026-27_dated-19.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260819915289325.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "6b5fe16ba22253bd7674dcc561886a0d",
-    "fetched_at": "2026-08-19T10:36:34.374198+00:00"
   }
 ]
