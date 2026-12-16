@@ -1,5 +1,27 @@
 [
   {
+    "title": "Click Here for Notification of COMEDK UGET 2027 Exam Date",
+    "url": "https://www.comedk.org/uploads/Notification-of-UG-Entrance-Test-Date.pdf",
+    "exam": "COMEDK",
+    "exam_id": "comedk",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://www.comedk.org/",
+    "id": "dd6ebe044eb9905c8a698a8de23c1082",
+    "fetched_at": "2026-12-16T14:07:31.914084+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "30d09248185ccdc2de666eba8552882a",
+    "fetched_at": "2026-12-16T14:03:43.679765+00:00"
+  },
+  {
     "title": "SCHEDULE OF 2ND ROUND OF OFFLINE COUNSELLING FOR ADMISSION IN POSTGRADUATE AYURVEDA COURSES (CODE-196) (THROUGH AIAPPGET 2026)_dated-15.12.2026.",
     "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612151060886552.pdf",
     "exam": "GGSIPU (IPU)",
@@ -5476,27 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "b6f3b69d0b9b9a2add86a1d128d960da",
     "fetched_at": "2026-08-19T11:32:40.040930+00:00"
-  },
-  {
-    "title": "NOTICE RELATING TO SPOT ROUND 02 (ONLINE) FOR THE PROG. BCA (CODE-114)/ BBA (Code 125)/ B.TECH (Code 131)/ B.Com (Code 146)/ BA LLB/BBA LLB (Code 121)._dated-19.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608191363542485.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "081f9fd6e3409988907c51853bd277c0",
-    "fetched_at": "2026-08-19T11:32:38.700560+00:00"
-  },
-  {
-    "title": "IGDTUW – Special Spot Round Notice",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3e45823afe1e5120cec11fc4c379a0c67/uploads/2026/08/20260819778431859.pdf",
-    "exam": "JAC Delhi",
-    "exam_id": "jac_delhi",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://jacdelhi.admissions.nic.in/",
-    "id": "17d0d79ad43b51fde5e863c72d503d01",
-    "fetched_at": "2026-08-19T11:32:25.794208+00:00"
   }
 ]
