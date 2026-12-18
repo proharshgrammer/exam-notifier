@@ -1,5 +1,27 @@
 [
   {
+    "title": "General Instructions regarding General Elective (GEC)/Multidisciplinary Courses (MDCs)",
+    "url": "https://www.cuh.ac.in/admin/uploads/files/General Instructions-GEC-MDC.pdf",
+    "exam": "CU Haryana",
+    "exam_id": "cu_haryana",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://www.cuh.ac.in/",
+    "id": "960a14351d778e41a4c24f1c03697a87",
+    "fetched_at": "2026-12-18T16:47:46.667622+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "50134865136f3347050d7f7e51ffbb5b",
+    "fetched_at": "2026-12-18T16:43:11.100222+00:00"
+  },
+  {
     "title": "Admissions Open for Distance Education Programmes (M.A. JMC, M.A. Hindi and M.Com.) – January Session 2026–27 | Last Date: 28 February 2027",
     "url": "https://www.cuh.ac.in/admin/uploads/files/dde2027.pdf",
     "exam": "CU Haryana",
@@ -5476,27 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "0551e233b391504b9936b128af059f70",
     "fetched_at": "2026-08-20T06:56:27.748770+00:00"
-  },
-  {
-    "title": "Revised CUET Merit for BBA (Code-125) Academic Session 2026-27_dated-20.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608201335110113.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "759b8fe691fbc1391f26b062feb9c799",
-    "fetched_at": "2026-08-20T06:56:25.619888+00:00"
-  },
-  {
-    "title": "ROUND 02 Commencement of process -Online Counselling Paramedical (B.PT/B.OT/BASLP/BPO/BMLS)(Code-119/124) and B.Ed.(SE) (Code-159) Choice Filling for the Academic Session 2026-27_dated-19.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608201705413711.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "bca424356d287063f235cfe679324f36",
-    "fetched_at": "2026-08-20T05:38:24.284234+00:00"
   }
 ]
