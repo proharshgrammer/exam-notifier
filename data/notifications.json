@@ -1,5 +1,16 @@
 [
   {
+    "title": "Admissions Open for Distance Education Programmes (M.A. JMC, M.A. Hindi and M.Com.) – January Session 2026–27 | Last Date: 28 February 2027",
+    "url": "https://www.cuh.ac.in/admin/uploads/files/dde2027.pdf",
+    "exam": "CU Haryana",
+    "exam_id": "cu_haryana",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://www.cuh.ac.in/",
+    "id": "32b2bc5031e660b93755dbda190d5239",
+    "fetched_at": "2026-12-18T11:04:58.661055+00:00"
+  },
+  {
     "title": "Click Here for Notification of COMEDK UGET 2027 Exam Date",
     "url": "https://www.comedk.org/uploads/Notification-of-UG-Entrance-Test-Date.pdf",
     "exam": "COMEDK",
@@ -5487,16 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "bca424356d287063f235cfe679324f36",
     "fetched_at": "2026-08-20T05:38:24.284234+00:00"
-  },
-  {
-    "title": "EXTENDED OPEN HOUSE -LLB (3 YEAR) (CET CODE 238): ADMISSION THROUGH CET AND CUET_dated-19.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608191036305141.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "b6f3b69d0b9b9a2add86a1d128d960da",
-    "fetched_at": "2026-08-19T11:32:40.040930+00:00"
   }
 ]
