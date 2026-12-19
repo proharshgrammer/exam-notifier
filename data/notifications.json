@@ -1,5 +1,16 @@
 [
   {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261219151550.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "9b937fe60e077f7f97a6ee39d9dbac7f",
+    "fetched_at": "2026-12-19T11:41:56.902026+00:00"
+  },
+  {
     "title": "General Instructions regarding General Elective (GEC)/Multidisciplinary Courses (MDCs)",
     "url": "https://www.cuh.ac.in/admin/uploads/files/General Instructions-GEC-MDC.pdf",
     "exam": "CU Haryana",
@@ -5487,16 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "3e9898c31dc22c3397c4067a7221dbc4",
     "fetched_at": "2026-08-20T06:56:28.964533+00:00"
-  },
-  {
-    "title": "Revised CUET Merit for B.Com (H) Academic Session 2026-27_dated-20.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608201721822092.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "0551e233b391504b9936b128af059f70",
-    "fetched_at": "2026-08-20T06:56:27.748770+00:00"
   }
 ]
