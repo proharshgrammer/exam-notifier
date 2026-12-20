@@ -1,6 +1,17 @@
 [
   {
     "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261220115912.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "a608f4acd08cd904507aac932fd6db0e",
+    "fetched_at": "2026-12-20T08:38:35.871421+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261219151550.pdf",
     "exam": "JEE Mains",
     "exam_id": "jee_mains",
@@ -5487,16 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "2eff032f1a075b82f05c6c942cba1e5d",
     "fetched_at": "2026-08-20T07:47:33.018254+00:00"
-  },
-  {
-    "title": "PHYSICAL REPORTING IN BA (JMC) (Code-126) and BA (ENG) CODE-184_dated-20.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260820438164291.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "3e9898c31dc22c3397c4067a7221dbc4",
-    "fetched_at": "2026-08-20T06:56:28.964533+00:00"
   }
 ]
