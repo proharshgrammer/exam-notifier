@@ -1,6 +1,17 @@
 [
   {
     "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "d0d678957a44d91bc4a8a7aaa0de6b14",
+    "fetched_at": "2026-12-20T15:07:48.207290+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261220115912.pdf",
     "exam": "JEE Mains",
     "exam_id": "jee_mains",
@@ -5487,16 +5498,5 @@
     "source_url": "https://www.comedk.org/",
     "id": "e6f0dfdd130142b4dadc083ef1fc0beb",
     "fetched_at": "2026-08-20T09:41:33.525390+00:00"
-  },
-  {
-    "title": "Revised CUET Merit for B.TECH (Code-131) Academic Session 2026-27_dated-20.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608201434081221.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "2eff032f1a075b82f05c6c942cba1e5d",
-    "fetched_at": "2026-08-20T07:47:33.018254+00:00"
   }
 ]
