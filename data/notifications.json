@@ -1,5 +1,49 @@
 [
   {
+    "title": "Notice for Tender Opening Meeting for Allotment of Shops/Other Utilities",
+    "url": "https://www.cuh.ac.in/admin/uploads/files/E&GA-5664.pdf",
+    "exam": "CU Haryana",
+    "exam_id": "cu_haryana",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://www.cuh.ac.in/",
+    "id": "a5fda578f45e21b7416ef3fcf8ae4e94",
+    "fetched_at": "2026-12-21T18:48:46.746695+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261221170648.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "78709129eb5a95ea6e7fb0bf243e5c55",
+    "fetched_at": "2026-12-21T18:44:46.754315+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261221181802.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "d54e7901827b455d864a4436a28d165b",
+    "fetched_at": "2026-12-21T18:44:45.323849+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "473397e2a0455a971edf32387cc8319e",
+    "fetched_at": "2026-12-21T18:44:42.073102+00:00"
+  },
+  {
     "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf",
     "exam": "JEE Mains",
@@ -5454,49 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "7ed43ddab734049689ba672e73dfdcd3",
     "fetched_at": "2026-08-21T06:03:12.769487+00:00"
-  },
-  {
-    "title": "REVISED CUET MERIT LIST FOR BCA PRG. CODE 114 FOR THE A.S.2026-27_dated-20.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608201063639556.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "b1ea5515f2dc5eefd161cf8ce5fbcbfe",
-    "fetched_at": "2026-08-20T13:04:47.462950+00:00"
-  },
-  {
-    "title": "NOTICE REGARDING LLB (3 YEARS) (CET CODE 238): ADMISSION THROUGH CUET (PG)_dated-20.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608202091098939.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "59f25747dc93f6dc6a61110ac6238c58",
-    "fetched_at": "2026-08-20T13:04:45.586340+00:00"
-  },
-  {
-    "title": "Click here for Architecture Vacant seats after Round 2 Allotment",
-    "url": "https://comedk.org/uploads/Architecture_Vacant_Seats_afte_Round-2_Allotmen_Notified_on _20.08.2026.PDF",
-    "exam": "COMEDK",
-    "exam_id": "comedk",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.comedk.org/",
-    "id": "8cf257dee47c4ee127c29adb0f7127ed",
-    "fetched_at": "2026-08-20T09:41:35.762563+00:00"
-  },
-  {
-    "title": "Click here for Architecture Cut-off Ranks after Round 2 Allotment",
-    "url": "https://comedk.org/uploads/Architecture-Cut-off-Ranks-After-Round-2-Allotment_Notified-on-20.08.2026.pdf",
-    "exam": "COMEDK",
-    "exam_id": "comedk",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.comedk.org/",
-    "id": "e6f0dfdd130142b4dadc083ef1fc0beb",
-    "fetched_at": "2026-08-20T09:41:33.525390+00:00"
   }
 ]
