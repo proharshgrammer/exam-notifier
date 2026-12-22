@@ -1,5 +1,16 @@
 [
   {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261222164757.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "07a6c696f266a16668d0e872c16b2cb1",
+    "fetched_at": "2026-12-22T15:39:48.723982+00:00"
+  },
+  {
     "title": "Notice for Tender Opening Meeting for Allotment of Shops/Other Utilities",
     "url": "https://www.cuh.ac.in/admin/uploads/files/E&GA-5664.pdf",
     "exam": "CU Haryana",
@@ -5487,16 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "928782ddb0d3d6d3459da830490d0f58",
     "fetched_at": "2026-08-21T07:04:27.545052+00:00"
-  },
-  {
-    "title": "EXTENSION OF DATE FOR FILLING UP OF ONLINE APPLICATION/ REGISTRATION FORMS FOR EXTENDED OPEN HOUSE OFFLINE COUNSELLING OF PROG. B.ARCH (CODE-100) A.S.2026-27_dated-21.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260821635964341.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "7ed43ddab734049689ba672e73dfdcd3",
-    "fetched_at": "2026-08-21T06:03:12.769487+00:00"
   }
 ]
