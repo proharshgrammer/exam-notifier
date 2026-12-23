@@ -1,5 +1,27 @@
 [
   {
+    "title": "Refer Privacy Notice – Regular Admissions",
+    "url": "https://www.lpu.in/privacy-notice-regular-admission.php",
+    "exam": "LPU Punjab",
+    "exam_id": "lpu_punjab",
+    "category": "Counselling",
+    "source_label": "LPU NEST Updates",
+    "source_url": "https://www.lpu.in/admission/admissions.php",
+    "id": "00693d9116d30718bfe7d919df9af734",
+    "fetched_at": "2026-12-23T08:35:32.096455+00:00"
+  },
+  {
+    "title": "Notice Regarding Semester Fee Submission for UG, PG and Ph.D. Students for January 2027 Session through Samarth Portal (01–31 January 2027",
+    "url": "https://www.cuh.ac.in/admin/uploads/files/Fees-Submission.pdf",
+    "exam": "CU Haryana",
+    "exam_id": "cu_haryana",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://www.cuh.ac.in/",
+    "id": "6e3bd52f36878ced9eccc63dc021f578",
+    "fetched_at": "2026-12-23T08:35:23.827612+00:00"
+  },
+  {
     "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261222164757.pdf",
     "exam": "JEE Mains",
@@ -5476,27 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "04281a746712de29f6da2680641805b6",
     "fetched_at": "2026-08-21T10:05:17.047190+00:00"
-  },
-  {
-    "title": "NSUT – Special Spot Round Notice",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3e45823afe1e5120cec11fc4c379a0c67/uploads/2026/08/202608211050491749.pdf",
-    "exam": "JAC Delhi",
-    "exam_id": "jac_delhi",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://jacdelhi.admissions.nic.in/",
-    "id": "2ad3194fba7cd109e813138a77a9c52c",
-    "fetched_at": "2026-08-21T10:05:05.417933+00:00"
-  },
-  {
-    "title": "CONDUCT OF SPECIAL ENTRANCE TEST (SET) FOR THE PROGRAMME B.ED. (CODE 122) AND B.ED. (SE) (CODE 159) AND BA(JMC) (CODE 126): A.S:2026-27_dated-21.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608211920404724.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "928782ddb0d3d6d3459da830490d0f58",
-    "fetched_at": "2026-08-21T07:04:27.545052+00:00"
   }
 ]
