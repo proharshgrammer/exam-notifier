@@ -1,5 +1,16 @@
 [
   {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261223205824.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "e63421ae6c28a2cc641afaec24579cd8",
+    "fetched_at": "2026-12-23T16:23:49.314772+00:00"
+  },
+  {
     "title": "Refer Privacy Notice – Regular Admissions",
     "url": "https://www.lpu.in/privacy-notice-regular-admission.php",
     "exam": "LPU Punjab",
@@ -5487,16 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "66534366913e55fbbe400e75a05d9628",
     "fetched_at": "2026-08-21T11:02:25.753247+00:00"
-  },
-  {
-    "title": "CUET MERIT LIST FOR B.A (ECO) PRG CODE 197 FOR THE A.S.2026-27_dated-21.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260821965059559.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "04281a746712de29f6da2680641805b6",
-    "fetched_at": "2026-08-21T10:05:17.047190+00:00"
   }
 ]
