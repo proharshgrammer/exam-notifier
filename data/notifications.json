@@ -1,6 +1,28 @@
 [
   {
     "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261227162701.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "7f5f3a7727b96b5848844c22156599d5",
+    "fetched_at": "2026-12-27T16:53:05.718279+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "42a723f5331bd674c42dce0a22fe386b",
+    "fetched_at": "2026-12-27T16:53:01.939489+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf",
     "exam": "JEE Mains",
     "exam_id": "jee_mains",
@@ -5476,27 +5498,5 @@
     "source_url": "https://nta.ac.in/",
     "id": "a695e4b5be98a5a2cd5d4141750281fc",
     "fetched_at": "2026-08-22T09:30:58.404306+00:00"
-  },
-  {
-    "title": "EXTENSION OF LAST DATE M.TECH(IBT) (CODE-151) SUBMISSION OF ONLINE APPLICATION FORMS A.S:2026.",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260822696074046.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "09b2bcdd7084f5cf7d0a3f12ccf337ef",
-    "fetched_at": "2026-08-22T05:35:32.309651+00:00"
-  },
-  {
-    "title": "Extended SCHEDULE FOR SPOT ROUND 2 (ONLINE) COUNSELLING; FOLLOWED BY OFFLINE ROUND FOR B.TECH/BBA/BCA and B.COM (H) PROG. through NLT/CET for the A.S: 2026-27_dated-20.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260821305588340.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "552cbadfc13b4626e752041fb6a2a540",
-    "fetched_at": "2026-08-21T12:59:18.233791+00:00"
   }
 ]
