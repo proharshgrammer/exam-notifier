@@ -1,6 +1,28 @@
 [
   {
     "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261228183106.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "259e75a4ea5cdfe68bb963f70a51fecb",
+    "fetched_at": "2026-12-28T20:40:18.691994+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261228203515.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "58b51890ecc1887d02e6677cd4ac1698",
+    "fetched_at": "2026-12-28T20:40:15.855806+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261227162701.pdf",
     "exam": "JEE Mains",
     "exam_id": "jee_mains",
@@ -5476,27 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "7cf6f5cf181bccf2fc6fcb48c3f17d39",
     "fetched_at": "2026-08-22T10:37:31.916425+00:00"
-  },
-  {
-    "title": "Schedule for Spot Round 3(Offline) counselling vide Notification No. 205/2026; F.No. IPU-7DI(Academic)/Offline Counselling/2026/2794 dated 21.08.2026 Stands Withdrawn_dated-22.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/2026082282074452.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "bdc5407470f50d320ca4ee25c52fc388",
-    "fetched_at": "2026-08-22T10:37:29.946484+00:00"
-  },
-  {
-    "title": "Latest @ NTA",
-    "url": "https://nta.ac.in/Download/Notice/Notice_20260822145116.pdf",
-    "exam": "JEE Mains",
-    "exam_id": "jee_mains",
-    "category": "Engineering Entrance",
-    "source_label": "NTA Official Website",
-    "source_url": "https://nta.ac.in/",
-    "id": "a695e4b5be98a5a2cd5d4141750281fc",
-    "fetched_at": "2026-08-22T09:30:58.404306+00:00"
   }
 ]
