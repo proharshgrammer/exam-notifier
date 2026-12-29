@@ -1,6 +1,17 @@
 [
   {
     "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "ad1f3c8cba7298d6790adec4336b2d7b",
+    "fetched_at": "2026-12-29T20:18:00.896563+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261228183106.pdf",
     "exam": "JEE Mains",
     "exam_id": "jee_mains",
@@ -5487,16 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "1c349fbd90ec007e8cd6db6e1a7d49a3",
     "fetched_at": "2026-08-22T14:31:44.284619+00:00"
-  },
-  {
-    "title": "Withholding and Rechecking of the Result of Spot Round 2 (Online) for the programmes BCA/BBA/B.TECH/B.COM/LLB_dated-22.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608222033037861.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "7cf6f5cf181bccf2fc6fcb48c3f17d39",
-    "fetched_at": "2026-08-22T10:37:31.916425+00:00"
   }
 ]
