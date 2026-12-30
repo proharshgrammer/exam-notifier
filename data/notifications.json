@@ -1,5 +1,82 @@
 [
   {
+    "title": "Admissions 2027-28",
+    "url": "https://cuh.ac.in/admin/uploads/files/NAAC%20Certificate%20CUH%202nd%20Cycle.pdf",
+    "exam": "CU Haryana",
+    "exam_id": "cu_haryana",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://www.cuh.ac.in/",
+    "id": "939ec15de38e6b9a87bc7deb99bc8b42",
+    "fetched_at": "2026-12-30T16:31:24.840097+00:00"
+  },
+  {
+    "title": "Admissions 2027-28",
+    "url": "https://www.cuh.ac.in/admission.aspx",
+    "exam": "CU Haryana",
+    "exam_id": "cu_haryana",
+    "category": "Counselling",
+    "source_label": "Official",
+    "source_url": "https://www.cuh.ac.in/",
+    "id": "725f290ff24c45ee56046f559ba814eb",
+    "fetched_at": "2026-12-30T16:31:23.229263+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "465a8439c41af56dd6e37800e9a7f87c",
+    "fetched_at": "2026-12-30T16:27:28.303551+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261230211053.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "7f3b6a56a32fcd03f0b93c45c1582210",
+    "fetched_at": "2026-12-30T16:27:26.536617+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261230211240.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "e34076d033ff33615fba47022784b0c2",
+    "fetched_at": "2026-12-30T16:27:25.325263+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "77e3ea28d89ddfc2303285d23e3d9dfd",
+    "fetched_at": "2026-12-30T16:27:23.995090+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261230211502.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "7ef535770ccd0718b6aaa937484817a2",
+    "fetched_at": "2026-12-30T16:27:22.011718+00:00"
+  },
+  {
     "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf",
     "exam": "JEE Mains",
@@ -5421,82 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "96822a9659161916ad52077c4ae75da5",
     "fetched_at": "2026-08-25T07:57:52.482586+00:00"
-  },
-  {
-    "title": "Tentative Vacancy Position of B.Com (Code: 146) as on 25/08/2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608251532569526.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "a2e5324abfd2e5472d7d9e3024663805",
-    "fetched_at": "2026-08-25T07:57:48.194982+00:00"
-  },
-  {
-    "title": "DTU updated vacancy for GENERAL Category for Special Spot Round 25.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3e45823afe1e5120cec11fc4c379a0c67/uploads/2026/08/20260825429522940.pdf",
-    "exam": "JAC Delhi",
-    "exam_id": "jac_delhi",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://jacdelhi.admissions.nic.in/",
-    "id": "e96b9ad8be26ee9877f06404e38f11fe",
-    "fetched_at": "2026-08-25T07:05:49.750618+00:00"
-  },
-  {
-    "title": "Notice Regarding Submission of Academic Fee for July 2026 Semester with Late Fee",
-    "url": "https://www.cuh.ac.in/admin/uploads/files/Finance-1193.pdf",
-    "exam": "CU Haryana",
-    "exam_id": "cu_haryana",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.cuh.ac.in/",
-    "id": "41a0b844445acef5e11f7a25ed375827",
-    "fetched_at": "2026-08-25T07:03:01.993880+00:00"
-  },
-  {
-    "title": "GUIDELINES FOR 3RD INTERNAL SLIDING FOR B.TECH. PROGRAMME 2026-27",
-    "url": "https://hbtu.admissions.nic.in/document/guidelines-for-3rd-internal-sliding-for-b-tech-programme-2026-27/",
-    "exam": "HBTU Counselling",
-    "exam_id": "hbtu",
-    "category": "Counselling",
-    "source_label": "HBTU Portal",
-    "source_url": "https://hbtu.admissions.nic.in/",
-    "id": "97e206e669afc5852bd0d7c9850957c6",
-    "fetched_at": "2026-08-24T08:58:58.364742+00:00"
-  },
-  {
-    "title": "Fee payment and Reporting Schedule of SPOT ROUND 2 (ONLINE); FOR Programmes B.TECH/ BBA/ BCA/ B.COM (H)/ and LLB through NLT/CET for the A.S: 2026-27_dated-22.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608221176903093.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "2daef4c10287f411f6c455e3d3da2b34",
-    "fetched_at": "2026-08-22T14:55:40.144340+00:00"
-  },
-  {
-    "title": "SCHEDULE FOR SPOT ROUND 3 (OFFLINE) COUNSELLING FOR B.TECH/ BBA/ BCA/ B.COM(H)/ LE BTECH/ BA (ENG) and BA (ECO) PROG. through NLT/CET/CUET for the A.S:2026-27_dated-22.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608221428135421.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "8da2eecf878c07cd0835a317800e9fa0",
-    "fetched_at": "2026-08-22T14:31:46.303193+00:00"
-  },
-  {
-    "title": "Fee payment and Reporting Schedule of SPOT ROUND 2 (ONLINE); FOR Programmes B.TECH/ BBA/ BCA/ B.COM (H)/ and LLB through NLT/CET for the A.S: 2026-27_dated-22.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608221354867440.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "1c349fbd90ec007e8cd6db6e1a7d49a3",
-    "fetched_at": "2026-08-22T14:31:44.284619+00:00"
   }
 ]
