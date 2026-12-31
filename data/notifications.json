@@ -1,5 +1,27 @@
 [
   {
+    "title": "Student Safety and Discipline Guidelines for 31 December 2026 and 1 January 2027",
+    "url": "https://www.mmmut.ac.in/News_content/31235news_12312026024109.pdf",
+    "exam": "MMMUT Counselling",
+    "exam_id": "mmmut",
+    "category": "Counselling",
+    "source_label": "MMMUT Main",
+    "source_url": "https://www.mmmut.ac.in/",
+    "id": "108ca572e142c5d2669c7ea62243b191",
+    "fetched_at": "2026-12-31T10:34:48.583764+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "157c18791d44a61ac3de62ee7a129e7c",
+    "fetched_at": "2026-12-31T10:30:37.018158+00:00"
+  },
+  {
     "title": "Admissions 2027-28",
     "url": "https://cuh.ac.in/admin/uploads/files/NAAC%20Certificate%20CUH%202nd%20Cycle.pdf",
     "exam": "CU Haryana",
@@ -5476,27 +5498,5 @@
     "source_url": "https://www.comedk.org/",
     "id": "acc95c66662cad7f3aa8c40d8219d983",
     "fetched_at": "2026-08-25T11:39:17.710526+00:00"
-  },
-  {
-    "title": "Tentative Vacancy Position of B.Tech (Code 131) as on 25/08/2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260825255796410.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "c7e39ea7b93a162d397fdfc722b86a73",
-    "fetched_at": "2026-08-25T07:57:54.256011+00:00"
-  },
-  {
-    "title": "Tentative Vacancy Position of BCA (Code: 114) as on 25/08/2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608251997174728.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "96822a9659161916ad52077c4ae75da5",
-    "fetched_at": "2026-08-25T07:57:52.482586+00:00"
   }
 ]
