@@ -1,5 +1,60 @@
 [
   {
+    "title": "Advertisement for Recruitment of Startup Ecosystem Manager",
+    "url": "https://www.mmmut.ac.in/News_content/04403news_12312026064537.pdf",
+    "exam": "MMMUT Counselling",
+    "exam_id": "mmmut",
+    "category": "Counselling",
+    "source_label": "MMMUT Main",
+    "source_url": "https://www.mmmut.ac.in/",
+    "id": "64ff69c0370c7c13555aafb57803ef2c",
+    "fetched_at": "2026-12-31T18:34:41.583914+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261231162503.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "51fa72ed578efbc66f471978fc8b59b7",
+    "fetched_at": "2026-12-31T18:30:42.656605+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261231171806.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "b1daf13ae924851a0760e1d71528d01c",
+    "fetched_at": "2026-12-31T18:30:40.220257+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261231174801.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "b6c1f65da01252795c394751d49f3589",
+    "fetched_at": "2026-12-31T18:30:38.433532+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261231174821.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "8115b9a41d95f5060698599da648d54d",
+    "fetched_at": "2026-12-31T18:30:35.474026+00:00"
+  },
+  {
     "title": "Student Safety and Discipline Guidelines for 31 December 2026 and 1 January 2027",
     "url": "https://www.mmmut.ac.in/News_content/31235news_12312026024109.pdf",
     "exam": "MMMUT Counselling",
@@ -5443,60 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "96757bbc7475cfd9316e23e891604d36",
     "fetched_at": "2026-08-25T13:04:03.524495+00:00"
-  },
-  {
-    "title": "CUET MERIT LIST FOR MCA PRG. CODE-105 FOR THE A.S. 2026-27",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608251137435811.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "ede2bb675afb11d687e633dbc76dc9ee",
-    "fetched_at": "2026-08-25T13:04:02.223484+00:00"
-  },
-  {
-    "title": "MBBS-CODE 103 SCHEDULE OF ACTIVITIES PURSUANT TO THE DECLARATION OF RESULT OF ROUND 01 FOR A.S:2026-27_dated-22.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260825364110909.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "7e8a91bcb389be0508c36ddd84dee03c",
-    "fetched_at": "2026-08-25T13:04:00.674405+00:00"
-  },
-  {
-    "title": "Notice – Last Date for Admission to Postgraduate Programmes",
-    "url": "https://www.cuh.ac.in/admin/uploads/files/AC-D-722 Notice-Last date of PG Admissions.pdf",
-    "exam": "CU Haryana",
-    "exam_id": "cu_haryana",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.cuh.ac.in/",
-    "id": "f3c27df53882223d056ee0a416051ba7",
-    "fetched_at": "2026-08-25T13:02:16.422150+00:00"
-  },
-  {
-    "title": "Tentative Vacancy Position of BBA (Code-125) as on_dated-25.08.2026",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608251522586332.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "0e26661521bdc972604c4b682f94b7c8",
-    "fetched_at": "2026-08-25T11:42:25.206792+00:00"
-  },
-  {
-    "title": "Click here for Architecture - Vacant Seats at the beginning of Round 3.",
-    "url": "https://www.comedk.org/uploads/Architecture_Vacant_Seats_Before_Start_of_Round_3__Notified_on_25_08_2026.pdf",
-    "exam": "COMEDK",
-    "exam_id": "comedk",
-    "category": "Counselling",
-    "source_label": "Official",
-    "source_url": "https://www.comedk.org/",
-    "id": "acc95c66662cad7f3aa8c40d8219d983",
-    "fetched_at": "2026-08-25T11:39:17.710526+00:00"
   }
 ]
