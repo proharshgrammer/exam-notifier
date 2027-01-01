@@ -1,5 +1,16 @@
 [
   {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20270101154558.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "ee8619dc176da7ae8ec1b6008d6f06cd",
+    "fetched_at": "2027-01-01T15:59:21.462039+00:00"
+  },
+  {
     "title": "Advertisement for Recruitment of Startup Ecosystem Manager",
     "url": "https://www.mmmut.ac.in/News_content/04403news_12312026064537.pdf",
     "exam": "MMMUT Counselling",
@@ -5487,16 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "1e29e036db1acf2c46d2e37d9e5cf90d",
     "fetched_at": "2026-08-25T13:04:04.882768+00:00"
-  },
-  {
-    "title": "CUET MERIT LIST FOR MBA PRG. CODE-101 FOR THE A.S. 2026-27",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608251372057596.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "96757bbc7475cfd9316e23e891604d36",
-    "fetched_at": "2026-08-25T13:04:03.524495+00:00"
   }
 ]
