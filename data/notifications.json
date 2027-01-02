@@ -1,6 +1,28 @@
 [
   {
     "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20270102133534.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "e7f57619a393a7730028c8c5e96c1b26",
+    "fetched_at": "2027-01-02T10:01:10.887081+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20270102135904.pdf",
+    "exam": "JEE Mains",
+    "exam_id": "jee_mains",
+    "category": "Engineering Entrance",
+    "source_label": "NTA Official Website",
+    "source_url": "https://nta.ac.in/",
+    "id": "a7f87ef91c0a4e740bf8ba951ded6873",
+    "fetched_at": "2027-01-02T10:01:08.323195+00:00"
+  },
+  {
+    "title": "Latest @ NTA",
     "url": "https://nta.ac.in/Download/Notice/Notice_20270101154558.pdf",
     "exam": "JEE Mains",
     "exam_id": "jee_mains",
@@ -5476,27 +5498,5 @@
     "source_url": "https://ipu.admissions.nic.in/",
     "id": "54c725375a5d64f1b4ac223f45df3936",
     "fetched_at": "2026-08-26T05:15:37.135382+00:00"
-  },
-  {
-    "title": "Extension of Last Date for Admission to Engineering Courses for the Session 2026-27 Diploma(Pharmacy): The 1st Online Centralised Counselling for the Diploma Pharmacy course has been temporarily kept on hold till further orders. A revised schedule will be published shortly. Regarding Notice for the seats reserved for Haryana State in Diploma in Printing Technology at Northern Regional Institute of Printing Technology, Tallarganj, Allahabad, (UP) for the session 2026-27 Regarding Postponement of B. Pharmacy Centralized counselling for the Session 2026-27 To deposit ADMF or Security Amount, please use Bank Account No.: 0087000111222785, IFSC: PUNB008700, Branch: Punjab National Bank, Sector 17B, Chandigarh (in place of IndusInd Bank account).",
-    "url": "https://hstes.org.in/Documents/2026/Notifications/Public Notice 25-08-2026.pdf",
-    "exam": "HSTES",
-    "exam_id": "hstes",
-    "category": "Counselling",
-    "source_label": "HSTES Portal",
-    "source_url": "https://hstes.org.in/",
-    "id": "a06c2d3ec7e82d529e94462a8eaeda0a",
-    "fetched_at": "2026-08-26T04:19:33.775465+00:00"
-  },
-  {
-    "title": "CUET MERIT LIST FOR BA(JMC) PRG. CODE-126 FOR THE A.S. 2026-27",
-    "url": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608251800172054.pdf",
-    "exam": "GGSIPU (IPU)",
-    "exam_id": "ggsipu",
-    "category": "Counselling",
-    "source_label": "IPU Portal",
-    "source_url": "https://ipu.admissions.nic.in/",
-    "id": "1e29e036db1acf2c46d2e37d9e5cf90d",
-    "fetched_at": "2026-08-25T13:04:04.882768+00:00"
   }
 ]
